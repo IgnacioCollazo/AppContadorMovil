@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FF66FF"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/lblCampo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100dp"
+        android:text="0"
+        android:textAlignment="center"
+        android:textSize="100sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="0" />
+
+    <Button
+        android:id="@+id/BtnIncrementar"
+        android:layout_width="140dp"
+        android:layout_height="67dp"
+        android:layout_marginTop="30dp"
+        android:onClick="incrementarContador"
+        android:text="@string/lblBtnIncrementar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lblCampo" />
+
+    <Button
+        android:id="@+id/BtnReset"
+        android:layout_width="140dp"
+        android:layout_height="67dp"
+        android:layout_marginTop="20dp"
+        android:onClick="ReiniciarContador"
+        android:text="@string/lblBtnReiniciar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/BtnIncrementar" />
+
+    <Button
+        android:id="@+id/BtnDecrementar"
+        android:layout_width="140dp"
+        android:layout_height="67dp"
+        android:layout_marginTop="20dp"
+        android:onClick="decrementarContador"
+        android:text="@string/lblBtnDecrementar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/BtnReset" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
